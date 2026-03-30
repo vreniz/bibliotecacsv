@@ -1,0 +1,15 @@
+📚 Enunciado 3 — Sistema de Biblioteca
+Título: Sistema de Gestión de Préstamos de Biblioteca
+Caso de uso: Como bibliotecario, necesitas gestionar los libros y sus préstamos.
+Datos del libro: ID, título, autor, género, estado (disponible/prestado).
+El sistema debe permitir:
+
+Registrar nuevo libro (ID único)
+Listar todos los libros
+Buscar libro por ID, título o autor
+Registrar préstamo (cambia estado a "prestado")
+Registrar devolución (cambia estado a "disponible")
+Eliminar libro (solo si está disponible)
+Extra: listar solo libros disponibles
+
+Requisitos técnicos: listas, diccionarios, funciones, try/except, persistencia en JSON.
